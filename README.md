@@ -132,7 +132,7 @@
 
 本项目**不作任何法律保证**：不声称"完全合法"；不声称 RICOH EULA 一定无效；不声称 reverse engineering 在所有地区一定合法；不声称写了免责条款就不存在责任。本 README 不构成法律意见。
 
-许可范围：本仓库的 MIT License **仅覆盖项目原创代码与文档**，**不覆盖 RICOH firmware**；用户自备的固件与 preset 数据均受其自身权利与条款约束。
+许可范围：本仓库的 MIT + NO CLAUDE License (MITNC-1.0) **仅覆盖项目原创代码与文档**，**不覆盖 RICOH firmware**；用户自备的固件与 preset 数据均受其自身权利与条款约束。
 
 RICOH 官方 GR III 固件下载页所附软件协议的第 4 项限制修改及逆向工程，第 6 项限制向第三方转交软件或副本及转授许可。请阅读 [RICOH 官方固件与软件许可页面](https://www.ricoh-imaging.co.jp/english/support/digital/gr3_s.html)。
 
@@ -194,7 +194,7 @@ v0.1 主要是**研究 / Agent 知识 Skill**；端到端的通用 build automat
 
 ## License
 
-项目原创代码与文档采用标准 [MIT License](LICENSE)（不修改正文）。MIT **不覆盖 RICOH firmware**。详见 [NOTICE](NOTICE) 与 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+项目原创代码与文档采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。MITNC-1.0 **不覆盖 RICOH firmware**。详见 [NOTICE](NOTICE) 与 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 ---
 
@@ -313,7 +313,7 @@ This is an **independent community research project. Not affiliated with or endo
 
 This project makes **no legal guarantees**: it does not claim legality everywhere, does not claim any EULA is unenforceable, does not claim reverse engineering is legal in all jurisdictions, and does not claim that a disclaimer eliminates liability. This README is not legal advice.
 
-License scope: the MIT License of this repository covers **only original project code and documentation** and **does not cover RICOH firmware**; user-supplied firmware and preset data remain subject to their own rights and terms.
+License scope: the MIT + NO CLAUDE License (MITNC-1.0) of this repository covers **only original project code and documentation** and **does not cover RICOH firmware**; user-supplied firmware and preset data remain subject to their own rights and terms.
 
 The agreement on RICOH’s official GR III download page restricts modification and reverse engineering (item 4), and third-party transfer and sublicensing (item 6). Read the [official RICOH firmware and software license page](https://www.ricoh-imaging.co.jp/english/support/digital/gr3_s.html).
 
@@ -373,4 +373,4 @@ v0.1 is primarily a **research / agent knowledge skill**; end-to-end generic bui
 
 ## License
 
-Original project code and documentation are released under the standard [MIT License](LICENSE) (unmodified text). MIT **does not cover RICOH firmware**. See [NOTICE](NOTICE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Original project code and documentation are released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). MITNC-1.0 **does not cover RICOH firmware**. See [NOTICE](NOTICE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

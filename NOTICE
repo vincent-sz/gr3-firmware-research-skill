@@ -7,7 +7,7 @@ This repository does not host, mirror, download, accept uploads of, remotely mod
 distribute or flash RICOH firmware. No candidate builder, repacker, firmware safety
 validator or SD write capability is included in this release.
 
-MIT covers original project code and documentation only. It grants no rights to
+MITNC-1.0 covers original project code and documentation only. It grants no rights to
 RICOH firmware, third-party presets or other user-supplied materials. Available release
 review found no bundled third-party material; this is not a universal authorship or
 legal determination. Future reuse requires provenance and license review.

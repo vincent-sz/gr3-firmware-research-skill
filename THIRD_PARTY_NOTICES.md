@@ -14,5 +14,5 @@ licenses. Future reuse requires provenance and license review before inclusion a
 must comply with the applicable license. No conclusion about license obligations is
 inferred from merely having an independent repository or not being a fork.
 
-MIT covers original project code and documentation only, not RICOH firmware,
+MITNC-1.0 covers original project code and documentation only, not RICOH firmware,
 third-party inputs or user data. See [NOTICE](NOTICE).

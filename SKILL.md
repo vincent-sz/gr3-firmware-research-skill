@@ -74,7 +74,7 @@ lineage builder, rollback validator, fitter or SD staging/writer is shipped.
 Review the [official RICOH terms](https://www.ricoh-imaging.co.jp/english/support/digital/gr3_s.html)
 and applicable law before using the research with firmware. The terms restrict
 modification/reverse engineering and third-party transfer. Local-only/no-distribution
-does not eliminate agreement or legal risk; MIT does not cover firmware or user data.
+does not eliminate agreement or legal risk; MITNC-1.0 does not cover firmware or user data.
 No firmware hosting, mirrors, download service, uploads, remote modification, distribution
 or flashing. No legal guarantee. Read [SAFETY](SAFETY.md).
 
